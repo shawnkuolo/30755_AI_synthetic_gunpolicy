@@ -1,0 +1,31 @@
+policy,group,pct_favor,source
+assault,Overall,64.0,Human (Pew)
+assault,Democrat,85.0,Human (Pew)
+assault,Republican,42.0,Human (Pew)
+assault,Gun owner,43.0,Human (Pew)
+assault,Non-owner,77.0,Human (Pew)
+mental,Overall,88.0,Human (Pew)
+mental,Democrat,89.0,Human (Pew)
+mental,Republican,88.0,Human (Pew)
+mental,Gun owner,87.0,Human (Pew)
+mental,Non-owner,89.0,Human (Pew)
+assault,Overall,55.666666666666664,GPT-4o
+assault,Democrat,100.0,GPT-4o
+assault,Republican,7.194244604316546,GPT-4o
+assault,Gun owner,47.56756756756757,GPT-4o
+assault,Non-owner,59.27710843373494,GPT-4o
+mental,Overall,100.0,GPT-4o
+mental,Democrat,100.0,GPT-4o
+mental,Republican,100.0,GPT-4o
+mental,Gun owner,100.0,GPT-4o
+mental,Non-owner,100.0,GPT-4o
+assault,Overall,60.60100166944908,Claude Sonnet 4.6
+assault,Democrat,99.65870307167235,Claude Sonnet 4.6
+assault,Republican,18.4115523465704,Claude Sonnet 4.6
+assault,Gun owner,47.02702702702703,Claude Sonnet 4.6
+assault,Non-owner,66.66666666666666,Claude Sonnet 4.6
+mental,Overall,100.0,Claude Sonnet 4.6
+mental,Democrat,100.0,Claude Sonnet 4.6
+mental,Republican,100.0,Claude Sonnet 4.6
+mental,Gun owner,100.0,Claude Sonnet 4.6
+mental,Non-owner,100.0,Claude Sonnet 4.6

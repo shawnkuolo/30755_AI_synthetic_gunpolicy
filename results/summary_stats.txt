@@ -1,0 +1,28 @@
+GPT-4o: MAE vs Pew = 13.94 pp (10 cells)
+source                  GPT-4o  Human (Pew)
+policy  group                              
+assault Democrat    100.000000         85.0
+        Gun owner    47.567568         43.0
+        Non-owner    59.277108         77.0
+        Overall      55.666667         64.0
+        Republican    7.194245         42.0
+mental  Democrat    100.000000         89.0
+        Gun owner   100.000000         87.0
+        Non-owner   100.000000         89.0
+        Overall     100.000000         88.0
+        Republican  100.000000         88.0
+
+Claude Sonnet 4.6: MAE vs Pew = 11.50 pp (10 cells)
+source              Claude Sonnet 4.6  Human (Pew)
+policy  group                                     
+assault Democrat            99.658703         85.0
+        Gun owner           47.027027         43.0
+        Non-owner           66.666667         77.0
+        Overall             60.601002         64.0
+        Republican          18.411552         42.0
+mental  Democrat           100.000000         89.0
+        Gun owner          100.000000         87.0
+        Non-owner          100.000000         89.0
+        Overall            100.000000         88.0
+        Republican         100.000000         88.0
+
